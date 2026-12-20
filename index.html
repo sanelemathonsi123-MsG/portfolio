@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sanele Mathonsi | CV &amp; Portfolio</title>
-  <meta name="description" content="Compact CV and portfolio of Sanele Mathonsi — UKZN Computer Science graduate." />
+  <meta name="description" content="CV and portfolio of Sanele Mathonsi — Software Development, Data Engineering, and Industrial Digitalisation." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -20,7 +20,7 @@
       --accent-soft: rgba(56, 189, 248, 0.14);
       --border: rgba(148, 163, 184, 0.16);
       --radius: 12px;
-      --max-w: 940px;
+      --max-w: 980px;
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -43,22 +43,22 @@
 
     .sheet {
       max-width: var(--max-w);
-      margin: 1.5rem auto;
-      padding: 0 1.25rem;
+      margin: 1.35rem auto;
+      padding: 0 1.2rem;
       display: flex;
       flex-direction: column;
-      gap: 0.9rem;
+      gap: 0.85rem;
     }
 
-    /* Top CV Header */
+    /* Header */
     .cv-top {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 1.25rem 1.5rem;
+      padding: 1.2rem 1.45rem;
       display: flex;
       justify-content: space-between;
-      align-items: center;
+      align-items: flex-start;
       gap: 1rem;
       flex-wrap: wrap;
     }
@@ -69,28 +69,35 @@
       line-height: 1.15;
     }
 
-    .cv-top .role {
+    .role {
       color: var(--accent);
-      font-size: 0.9rem;
+      font-size: 0.82rem;
       font-weight: 600;
-      margin-top: 0.2rem;
+      letter-spacing: 0.04em;
+      margin-top: 0.25rem;
     }
 
-    .cv-actions {
+    .contact-meta {
       display: flex;
-      align-items: center;
-      gap: 0.6rem;
-      flex-wrap: wrap;
-      font-size: 0.84rem;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 0.25rem;
+      font-size: 0.82rem;
       color: var(--muted);
     }
 
-    .cv-actions a:hover { color: var(--accent); text-decoration: underline; }
+    .contact-row {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
 
     .btn {
-      padding: 0.45rem 0.85rem;
+      padding: 0.4rem 0.8rem;
       border-radius: 8px;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       font-weight: 600;
       cursor: pointer;
       border: 1px solid var(--border);
@@ -99,13 +106,11 @@
     }
 
     .btn:hover { border-color: var(--accent); color: var(--accent); }
-    .btn-primary { background: var(--accent); color: #0f172a; border-color: transparent; }
-    .btn-primary:hover { color: #0f172a; opacity: 0.92; }
 
     /* Tabs */
     .tablist {
       display: flex;
-      gap: 0.4rem;
+      gap: 0.35rem;
       flex-wrap: wrap;
       background: var(--surface-2);
       border: 1px solid var(--border);
@@ -118,9 +123,9 @@
       border: 0;
       color: var(--muted);
       font-family: inherit;
-      font-size: 0.84rem;
+      font-size: 0.83rem;
       font-weight: 600;
-      padding: 0.5rem 0.9rem;
+      padding: 0.48rem 0.85rem;
       border-radius: 8px;
       cursor: pointer;
     }
@@ -131,73 +136,98 @@
       color: var(--accent);
     }
 
-    /* Panel */
+    /* Panels */
     .panel {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 1.35rem 1.5rem;
+      padding: 1.25rem 1.45rem;
     }
 
     .panel[hidden] { display: none; }
 
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 0.9rem;
+    .stack {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
     }
 
-    .mini-card {
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 0.8rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 0.8rem;
+    }
+
+    .card {
       background: var(--surface-2);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 1rem 1.15rem;
+      padding: 0.95rem 1.1rem;
     }
 
-    .mini-card h2, .mini-card h3 {
+    .card h2, .card h3 {
       font-size: 0.95rem;
-      margin-bottom: 0.2rem;
+      line-height: 1.3;
     }
 
-    .meta {
-      font-size: 0.8rem;
+    .sub {
+      font-size: 0.79rem;
       color: var(--accent);
       font-weight: 500;
+      margin: 0.2rem 0 0.45rem;
+    }
+
+    .muted {
+      font-size: 0.84rem;
+      color: var(--muted);
       margin-bottom: 0.45rem;
     }
 
-    .mini-card p, .mini-card li {
-      font-size: 0.86rem;
+    p {
+      font-size: 0.88rem;
       color: #cbd5e1;
     }
 
-    .mini-card ul {
+    ul {
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 0.25rem;
+      gap: 0.24rem;
     }
 
-    .mini-card li::before {
-      content: "▸ ";
+    li {
+      font-size: 0.83rem;
+      color: #cbd5e1;
+      padding-left: 0.95rem;
+      position: relative;
+    }
+
+    li::before {
+      content: "▸";
+      position: absolute;
+      left: 0;
       color: var(--accent);
     }
 
-    .card-head {
+    .card-top {
       display: flex;
       justify-content: space-between;
-      align-items: center;
+      align-items: baseline;
       gap: 0.5rem;
-      margin-bottom: 0.25rem;
     }
 
-    .pill {
-      font-size: 0.68rem;
+    .badge {
+      font-size: 0.71rem;
       font-weight: 600;
-      color: #fde047;
-      background: rgba(253, 224, 71, 0.12);
-      border: 1px solid rgba(253, 224, 71, 0.25);
-      padding: 0.1rem 0.48rem;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.12rem 0.5rem;
       border-radius: 999px;
       white-space: nowrap;
     }
@@ -205,42 +235,72 @@
     .tags {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.35rem;
-      margin-top: 0.65rem;
+      gap: 0.32rem;
+      margin-top: 0.55rem;
     }
 
     .tag {
-      font-size: 0.74rem;
-      padding: 0.2rem 0.52rem;
+      font-size: 0.72rem;
+      padding: 0.18rem 0.48rem;
       border-radius: 6px;
       background: var(--bg);
       border: 1px solid var(--border);
       color: var(--text);
     }
 
+    details {
+      margin-top: 0.5rem;
+    }
+
+    summary {
+      cursor: pointer;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--accent);
+      user-select: none;
+    }
+
+    details ul {
+      margin-top: 0.45rem;
+    }
+
     .kpi-strip {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 0.75rem;
-      margin-top: 0.9rem;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.7rem;
+      margin-top: 0.85rem;
     }
 
     .kpi {
       background: var(--surface-2);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 0.75rem 1rem;
+      padding: 0.7rem 0.9rem;
     }
 
-    .kpi strong { display: block; font-size: 1.05rem; color: var(--accent); }
-    .kpi span { font-size: 0.78rem; color: var(--muted); }
+    .kpi strong { display: block; font-size: 1rem; color: var(--accent); }
+    .kpi span { font-size: 0.76rem; color: var(--muted); }
+
+    .note {
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    @media (max-width: 680px) {
+      .contact-meta, .contact-row {
+        align-items: flex-start;
+        justify-content: flex-start;
+      }
+    }
 
     @media print {
       .tablist, .btn { display: none; }
-      .panel[hidden] { display: block; margin-top: 0.75rem; }
+      .panel[hidden] { display: block; margin-top: 0.65rem; }
+      details { open: true; }
       body { background: #fff; color: #0f172a; }
-      .cv-top, .panel, .mini-card, .kpi { background: #fff; border-color: #cbd5e1; }
-      .mini-card p, .mini-card li { color: #1e293b; }
+      .cv-top, .panel, .card, .kpi { background: #fff; border-color: #cbd5e1; }
+      p, li { color: #1e293b; }
     }
   </style>
 </head>
@@ -248,103 +308,274 @@
   <div class="sheet">
     <header class="cv-top">
       <div>
-        <h1>Sanele Mathonsi</h1>
-        <div class="role">BSc Computer Science (UKZN) · Data Analytics, Power Platform &amp; Software</div>
+        <h1>SANELE MATHONSI</h1>
+        <div class="role">SOFTWARE DEVELOPMENT | DATA ENGINEERING | INDUSTRIAL DIGITALISATION</div>
       </div>
-      <div class="cv-actions">
-        <span>Durban, SA</span>
-        <span>·</span>
-        <!-- Replace before deploying -->
-        <a href="mailto:your.email@example.com">Email</a>
-        <a href="https://github.com/sanelemathonsi123-msg" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <button type="button" class="btn" onclick="window.print()">PDF</button>
+      <div class="contact-meta">
+        <span>Durban, KwaZulu-Natal, South Africa</span>
+        <div class="contact-row">
+          <span>Phone: To be added</span>
+          <span>·</span>
+          <span>Email: To be added</span>
+          <span>·</span>
+          <span>LinkedIn: To be added</span>
+          <button type="button" class="btn" onclick="window.print()">PDF</button>
+        </div>
       </div>
     </header>
 
     <div class="tablist" role="tablist" aria-label="CV Sections">
-      <button class="tab" role="tab" aria-selected="true" aria-controls="tab-profile" id="t-profile">Profile</button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="tab-career" id="t-career">Experience &amp; Ed</button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="tab-projects" id="t-projects">Projects (4)</button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="tab-skills" id="t-skills">Skills &amp; Hobbies</button>
+      <button class="tab" role="tab" aria-selected="true" aria-controls="p-profile" id="t-profile">Profile</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-exp" id="t-exp">Experience &amp; Ed</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-projects" id="t-projects">Projects (6)</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-skills" id="t-skills">Technical Skills</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-ot" id="t-ot">OT &amp; Interests</button>
     </div>
 
-    <section class="panel" id="tab-profile" role="tabpanel" aria-labelledby="t-profile">
-      <p style="color:#cbd5e1;font-size:0.94rem;">
-        Computer Science graduate with 1 year of Manufacturing Excellence (ManEx) internship experience at Unilever Maydon Wharf. Focused on extracting, validating, and visualizing operational data with SQL, Python, and Power Platform while building full-stack and ML projects.
-      </p>
-      <div class="kpi-strip">
-        <div class="kpi"><strong>1 Yr</strong><span>Unilever ManEx Intern</span></div>
-        <div class="kpi"><strong>BSc CS</strong><span>UKZN Graduate</span></div>
-        <div class="kpi"><strong>4 Builds</strong><span>Data, API, ML &amp; Algo</span></div>
+    <!-- Profile -->
+    <section class="panel" id="p-profile" role="tabpanel" aria-labelledby="t-profile">
+      <div class="stack">
+        <p>
+          Technically driven Computer Science professional with practical experience in software development, data analytics, cloud data integration and industrial digitalisation. Experienced in developing Python-based applications, interactive dashboards and manufacturing intelligence prototypes that integrate operational data from enterprise systems, cloud platforms and industrial equipment.
+        </p>
+        <p>
+          Technical experience includes Python, FastAPI, JavaScript, SQL, Kusto Query Language (KQL), Power BI, Azure Data Explorer and Azure Databricks, with a growing understanding of industrial automation, PLC communication, OPC UA, IT/OT integration, virtualisation and industrial networking. Combines software engineering capabilities with practical manufacturing knowledge to support operational monitoring, data analysis, maintenance tracking and decision support.
+        </p>
+        <div class="kpi-strip">
+          <div class="kpi"><strong>Unilever · 2026</strong><span>YES Intern, ManEx Support</span></div>
+          <div class="kpi"><strong>6 Prototypes</strong><span>Factory 215, Artisan, Speed &amp; DFOS</span></div>
+          <div class="kpi"><strong>Cloud &amp; BI</strong><span>ADX, Databricks, KQL, Power BI</span></div>
+          <div class="kpi"><strong>UKZN</strong><span>Computer Science Studies</span></div>
+        </div>
       </div>
     </section>
 
-    <section class="panel" id="tab-career" role="tabpanel" aria-labelledby="t-career" hidden>
-      <div class="grid-2">
-        <article class="mini-card">
-          <h2>ManEx Intern</h2>
-          <div class="meta">Unilever · Maydon Wharf · 1 Year</div>
-          <ul>
-            <li>Cleaned, validated &amp; transformed factory KPI data.</li>
-            <li>Supported Power Platform reporting &amp; workflows.</li>
-            <li>Partnered with operations on decision-ready metrics.</li>
-          </ul>
+    <!-- Experience & Education -->
+    <section class="panel" id="p-exp" role="tabpanel" aria-labelledby="t-exp" hidden>
+      <div class="stack">
+        <article class="card">
+          <div class="card-top">
+            <h2>UNILEVER — YES Intern | Manufacturing Excellence Support</h2>
+            <span class="badge">2026</span>
+          </div>
+          <div class="sub">Maydon Wharf Factory, Durban · Personal Wash, Personal Products &amp; Phoenix</div>
+          <p class="muted">Supported manufacturing operations through data analytics, digital solutions, performance reporting and technical investigations.</p>
+          <div class="grid-3">
+            <div>
+              <h3 style="font-size:0.84rem;color:var(--accent);margin-bottom:0.35rem;">Software &amp; Digital</h3>
+              <ul>
+                <li>Python prototypes for monitoring &amp; operational intelligence.</li>
+                <li>Web apps with FastAPI, HTML, CSS &amp; JavaScript.</li>
+                <li>Azure Data Explorer integration &amp; operational APIs.</li>
+                <li>Counters, speeds, disturbances &amp; dashboard views.</li>
+              </ul>
+            </div>
+            <div>
+              <h3 style="font-size:0.84rem;color:var(--accent);margin-bottom:0.35rem;">Data &amp; BI</h3>
+              <ul>
+                <li>Power BI semantic models &amp; KQL telemetry queries.</li>
+                <li>Power BI &amp; Excel reporting solutions.</li>
+                <li>Data-quality audits for missing/inconsistent signals.</li>
+                <li>Unified multi-source reporting exploration.</li>
+              </ul>
+            </div>
+            <div>
+              <h3 style="font-size:0.84rem;color:var(--accent);margin-bottom:0.35rem;">DFOS &amp; KPIs</h3>
+              <ul>
+                <li>DFOS governance, OEE, OR &amp; loss analysis.</li>
+                <li>Downtime &amp; production-vs-plan investigations.</li>
+                <li>Monthly scorecards &amp; MDCS KPI reporting.</li>
+                <li>Access, refresh &amp; telemetry troubleshooting.</li>
+              </ul>
+            </div>
+          </div>
         </article>
-        <article class="mini-card">
-          <h2>BSc Computer Science</h2>
-          <div class="meta">University of KwaZulu-Natal (UKZN)</div>
-          <ul>
-            <li>Data structures, algorithms &amp; OOP.</li>
-            <li>Relational databases, networks &amp; AI.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
 
-    <section class="panel" id="tab-projects" role="tabpanel" aria-labelledby="t-projects" hidden>
-      <div class="grid-2">
-        <article class="mini-card">
-          <div class="card-head"><h3>Task &amp; Inventory App</h3><span class="pill">In Progress</span></div>
-          <p>REST API, auth, RBAC, and normalized SQL backend.</p>
-          <div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">JS</span></div>
-        </article>
-        <article class="mini-card">
-          <div class="card-head"><h3>ETL Pipeline &amp; KPI BI</h3><span class="pill">In Progress</span></div>
-          <p>Automated CSV/API validation, star schema &amp; Power BI.</p>
-          <div class="tags"><span class="tag">Python</span><span class="tag">ETL</span><span class="tag">Power BI</span></div>
-        </article>
-        <article class="mini-card">
-          <div class="card-head"><h3>Classification Web App</h3><span class="pill">In Progress</span></div>
-          <p>Model comparison, CV metrics &amp; prediction UI.</p>
-          <div class="tags"><span class="tag">Scikit-Learn</span><span class="tag">Pandas</span></div>
-        </article>
-        <article class="mini-card">
-          <div class="card-head"><h3>Algo Visualizer</h3><span class="pill">In Progress</span></div>
-          <p>Sorting &amp; pathfinding animations with speed controls.</p>
-          <div class="tags"><span class="tag">HTML/CSS</span><span class="tag">Algorithms</span></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="panel" id="tab-skills" role="tabpanel" aria-labelledby="t-skills" hidden>
-      <div class="grid-2">
-        <div class="mini-card">
-          <h3>Power Platform &amp; BI</h3>
+        <article class="card">
+          <div class="card-top">
+            <h2>UNIVERSITY OF KWAZULU-NATAL (UKZN) — Computer Science Studies</h2>
+            <span class="badge">Status TBC</span>
+          </div>
+          <div class="sub">Qualification and completion status to be confirmed.</div>
           <div class="tags">
-            <span class="tag">Power BI</span><span class="tag">Power Apps</span><span class="tag">Power Automate</span>
-            <span class="tag">DAX</span><span class="tag">Power Query</span><span class="tag">Azure Databricks</span>
+            <span class="tag">Computer Programming</span>
+            <span class="tag">Software Development</span>
+            <span class="tag">Database Systems</span>
+            <span class="tag">Algorithms &amp; Problem-Solving</span>
+            <span class="tag">Computing Systems</span>
+            <span class="tag">Data Processing</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="panel" id="p-projects" role="tabpanel" aria-labelledby="t-projects" hidden>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-top"><h3>1. Factory 215</h3><span class="badge">Intelligence</span></div>
+          <div class="sub">Manufacturing Intelligence &amp; Decision-Support</div>
+          <p>Prototype giving visibility into machine behaviour, counter resets, rate calculations and DFOS semantic measures.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">ADX</span><span class="tag">KQL</span><span class="tag">Power BI APIs</span></div>
+          <details>
+            <summary>Implementation details</summary>
+            <ul>
+              <li>FastAPI backend + HTML/CSS/JS dashboard.</li>
+              <li>API endpoints for telemetry, trends &amp; counter resets.</li>
+            </ul>
+          </details>
+        </article>
+
+        <article class="card">
+          <div class="card-top"><h3>2. Artisan Maintenance Control</h3><span class="badge">Maintenance</span></div>
+          <div class="sub">Maintenance Work Tracking &amp; Analytics</div>
+          <p>Tracks TAG/EWO records, shift filters, backlogs and equipment hotspots across factory lines.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Databricks</span><span class="tag">OAuth</span><span class="tag">REST</span></div>
+          <details>
+            <summary>Implementation details</summary>
+            <ul>
+              <li>OAuth connection &amp; paginated SQL queries.</li>
+              <li>Assignment, closure, carryover &amp; hotspot views.</li>
+            </ul>
+          </details>
+        </article>
+
+        <article class="card">
+          <div class="card-top"><h3>3. Industrial Machine Speed Analytics</h3><span class="badge">Telemetry</span></div>
+          <div class="sub">Historical Machine Behaviour &amp; Speed Monitoring</div>
+          <p>Compares live speeds against nominal rates and tracks running, stopped, blocked and waiting states.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">KQL</span><span class="tag">ADX</span><span class="tag">Streamlit</span><span class="tag">Power BI</span></div>
+          <details>
+            <summary>Implementation details</summary>
+            <ul>
+              <li>Boolean state analysis &amp; missing-signal checks.</li>
+              <li>Bottleneck-machine speed governance exploration.</li>
+            </ul>
+          </details>
+        </article>
+
+        <article class="card">
+          <div class="card-top"><h3>4. Kaizen &amp; OEE Analytics</h3><span class="badge">CI / BI</span></div>
+          <div class="sub">Continuous Improvement &amp; Performance Intelligence</div>
+          <p>Links Kaizen initiatives to production lines, loss categories and before/after benefit validation.</p>
+          <div class="tags"><span class="tag">Power BI</span><span class="tag">Excel</span><span class="tag">DAX</span><span class="tag">Power Query</span><span class="tag">DFOS</span></div>
+          <details>
+            <summary>Implementation details</summary>
+            <ul>
+              <li>Structured Excel &amp; semantic-model relationships.</li>
+              <li>Prototype reporting built on illustrative data.</li>
+            </ul>
+          </details>
+        </article>
+
+        <article class="card">
+          <div class="card-top"><h3>5. PJ3 Reject &amp; Disturbance Intelligence</h3><span class="badge">Quality</span></div>
+          <div class="sub">Manufacturing Data Analytics Prototype</div>
+          <p>Monitors reject counters and disturbances while separating machine rejects from confirmed waste.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">ADX</span><span class="tag">KQL</span></div>
+          <details>
+            <summary>Implementation details</summary>
+            <ul>
+              <li>Historical reject trends &amp; operating-state checks.</li>
+            </ul>
+          </details>
+        </article>
+
+        <article class="card">
+          <div class="card-top"><h3>6. DFOS-Inspired Reporting App</h3><span class="badge">Frontend</span></div>
+          <div class="sub">Manufacturing Dashboard Prototype</div>
+          <p>Browser interface with line navigation, downtime/loss visuals, filters and system-integration concepts.</p>
+          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Power BI</span></div>
+          <details>
+            <summary>Implementation details</summary>
+            <ul>
+              <li>Multi-line navigation &amp; performance reporting views.</li>
+            </ul>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="panel" id="p-skills" role="tabpanel" aria-labelledby="t-skills" hidden>
+      <div class="grid-3">
+        <div class="card">
+          <h3>1. Software Development</h3>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">HTML5</span><span class="tag">CSS3</span>
+            <span class="tag">FastAPI</span><span class="tag">Streamlit</span><span class="tag">REST APIs</span>
+            <span class="tag">VS Code</span><span class="tag">Debugging</span>
           </div>
         </div>
-        <div class="mini-card">
-          <h3>Code &amp; CS</h3>
+        <div class="card">
+          <h3>2. Data Engineering &amp; Analytics</h3>
           <div class="tags">
-            <span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Java</span><span class="tag">JavaScript</span>
-            <span class="tag">Git</span><span class="tag">REST APIs</span><span class="tag">DB Design</span>
+            <span class="tag">SQL</span><span class="tag">KQL</span><span class="tag">DAX</span><span class="tag">Power BI</span>
+            <span class="tag">Power Query</span><span class="tag">Excel</span><span class="tag">ETL &amp; Validation</span>
+            <span class="tag">KPI Modelling</span>
           </div>
         </div>
-        <div class="mini-card" style="grid-column: 1 / -1;">
-          <h3>Hobbies &amp; Interests</h3>
-          <p>Dashboard storytelling, coding/algorithm practice, and keeping up with cloud &amp; AI workflows. References available on request.</p>
+        <div class="card">
+          <h3>3. Cloud &amp; Data Integration</h3>
+          <div class="tags">
+            <span class="tag">Azure Data Explorer</span><span class="tag">Azure Databricks</span>
+            <span class="tag">Semantic Models</span><span class="tag">Microsoft Entra</span><span class="tag">OAuth</span>
+            <span class="tag">Telemetry APIs</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>4. Industrial Automation &amp; OT</h3>
+          <div class="tags">
+            <span class="tag">PLCs</span><span class="tag">ControlLogix</span><span class="tag">OPC UA</span>
+            <span class="tag">EtherNet/IP</span><span class="tag">IT/OT Integration</span><span class="tag">Industrial DMZ</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>5. Infrastructure &amp; Virtualisation</h3>
+          <div class="tags">
+            <span class="tag">Virtual Machines</span><span class="tag">VMware</span><span class="tag">Docker</span>
+            <span class="tag">Segmentation</span><span class="tag">Acronis Recovery</span><span class="tag">Bootable Media</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Additional Competencies</h3>
+          <div class="tags">
+            <span class="tag">Problem-Solving</span><span class="tag">Systems Thinking</span>
+            <span class="tag">Data Quality</span><span class="tag">Documentation</span>
+            <span class="tag">Continuous Improvement</span><span class="tag">Collaboration</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OT Exposure & Career Interests -->
+    <section class="panel" id="p-ot" role="tabpanel" aria-labelledby="t-ot" hidden>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Industrial Technology Exposure</h3>
+          <div class="sub">PLCs, Communication &amp; IT/OT Infrastructure</div>
+          <ul>
+            <li>Explored Allen-Bradley ControlLogix training gear, I/O signals &amp; OPC UA exchange.</li>
+            <li>Studied industrial DMZ architecture and IT/OT data boundaries.</li>
+            <li>Observed server recovery workflows using bootable media, external storage &amp; Acronis.</li>
+            <li>Explored virtualisation and containerisation concepts for industrial systems.</li>
+          </ul>
+          <p class="note" style="margin-top:0.6rem;">Technical learning and practical exposure rather than independent ownership of production infrastructure.</p>
+        </div>
+        <div class="card">
+          <h3>Career Interests</h3>
+          <div class="sub">Target Roles &amp; Domains</div>
+          <div class="tags">
+            <span class="tag">Software Engineering</span>
+            <span class="tag">Backend Development</span>
+            <span class="tag">Data Engineering</span>
+            <span class="tag">BI Development</span>
+            <span class="tag">Cloud Computing</span>
+            <span class="tag">Industrial Digitalisation</span>
+            <span class="tag">Industrial IoT</span>
+            <span class="tag">Manufacturing Tech</span>
+            <span class="tag">OT &amp; Industrial Data</span>
+          </div>
         </div>
       </div>
     </section>
