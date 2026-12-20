@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sanele Mathonsi | Software & Data Portfolio</title>
-  <meta name="description" content="Portfolio of Sanele Mathonsi — UKZN Computer Science graduate specializing in data analytics, Power Platform, software engineering, and databases." />
+  <title>Sanele Mathonsi | CV &amp; Portfolio</title>
+  <meta name="description" content="CV and portfolio of Sanele Mathonsi — UKZN Computer Science graduate specializing in data analytics, Power Platform, software engineering, and databases." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -18,12 +18,12 @@
       --muted: #94a3b8;
       --accent: #38bdf8;
       --accent-soft: rgba(56, 189, 248, 0.12);
-      --border: rgba(148, 163, 184, 0.15);
-      --radius: 14px;
-      --max-w: 1000px;
+      --border: rgba(148, 163, 184, 0.16);
+      --radius: 12px;
+      --max-w: 880px;
     }
 
-    * {
+    *, *::before, *::after {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
@@ -46,12 +46,18 @@
       text-decoration: none;
     }
 
-    /* Navigation */
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 6px;
+    }
+
+    /* Sticky Bar */
     header {
       position: sticky;
       top: 0;
       z-index: 10;
-      background: rgba(15, 23, 42, 0.85);
+      background: rgba(15, 23, 42, 0.88);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
     }
@@ -59,345 +65,380 @@
     nav {
       max-width: var(--max-w);
       margin: 0 auto;
-      padding: 1rem 1.5rem;
+      padding: 0.9rem 1.5rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
-    }
-
-    .logo {
-      font-weight: 700;
-      font-size: 1.05rem;
-      letter-spacing: -0.02em;
-    }
-
-    .logo span {
-      color: var(--accent);
+      gap: 1rem;
     }
 
     .nav-links {
       display: flex;
-      gap: 1.5rem;
-      font-size: 0.9rem;
+      gap: 1.15rem;
+      font-size: 0.85rem;
       color: var(--muted);
+      flex-wrap: wrap;
     }
 
     .nav-links a:hover {
       color: var(--text);
     }
 
-    /* Layout */
+    .print-btn {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 0.42rem 0.85rem;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .print-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* CV Sheet */
     main {
       max-width: var(--max-w);
-      margin: 0 auto;
+      margin: 2rem auto 4rem;
       padding: 0 1.5rem;
     }
 
-    section {
-      padding: 4.5rem 0;
+    .cv-header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem 2.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1.5rem;
+      flex-wrap: wrap;
     }
 
-    /* Hero */
-    .hero {
-      padding: 5.5rem 0 3.5rem;
-    }
-
-    .badge {
-      display: inline-block;
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-size: 0.8rem;
-      font-weight: 600;
-      padding: 0.35rem 0.85rem;
-      border-radius: 999px;
-      margin-bottom: 1.25rem;
-      border: 1px solid rgba(56, 189, 248, 0.25);
-    }
-
-    .hero h1 {
-      font-size: clamp(2.25rem, 5vw, 3.4rem);
-      font-weight: 700;
-      line-height: 1.15;
+    .cv-header h1 {
+      font-size: clamp(2rem, 4vw, 2.6rem);
       letter-spacing: -0.03em;
+      line-height: 1.15;
+    }
+
+    .cv-role {
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 1rem;
+      margin-top: 0.35rem;
+    }
+
+    .cv-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+      text-align: right;
+    }
+
+    .cv-meta a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    /* CV Sections */
+    .cv-section {
+      margin-top: 2.25rem;
+      scroll-margin-top: 4.5rem;
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
       margin-bottom: 1rem;
     }
 
-    .hero p {
-      max-width: 650px;
-      color: var(--muted);
-      font-size: 1.1rem;
-      margin-bottom: 2rem;
+    .section-heading::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--border);
     }
 
-    .cta-group {
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem 1.75rem;
+    }
+
+    .profile-text {
+      color: #cbd5e1;
+      font-size: 0.98rem;
+    }
+
+    /* Entries (Education & Experience) */
+    .entry-list {
       display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .entry {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.4rem 1.75rem;
+    }
+
+    .entry-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
       gap: 1rem;
       flex-wrap: wrap;
     }
 
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      padding: 0.7rem 1.4rem;
-      border-radius: 10px;
-      font-size: 0.95rem;
-      font-weight: 500;
-      transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
-    }
-
-    .btn:hover {
-      transform: translateY(-2px);
-    }
-
-    .btn-primary {
-      background: var(--accent);
-      color: #0f172a;
+    .entry-title {
+      font-size: 1.06rem;
       font-weight: 600;
     }
 
-    .btn-secondary {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      color: var(--text);
-    }
-
-    .btn-secondary:hover {
-      border-color: var(--muted);
-    }
-
-    /* Section Headings */
-    .section-title {
-      font-size: 1.65rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      margin-bottom: 0.45rem;
-    }
-
-    .section-subtitle {
-      color: var(--muted);
-      margin-bottom: 2rem;
-      font-size: 0.95rem;
-    }
-
-    /* About & Experience */
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1.3fr 1fr;
-      gap: 2rem;
-      align-items: start;
-    }
-
-    .about-text p {
-      color: var(--muted);
-      margin-bottom: 1rem;
-    }
-
-    .timeline-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.5rem;
-    }
-
-    .timeline-item + .timeline-item {
-      margin-top: 1.25rem;
-      padding-top: 1.25rem;
-      border-top: 1px solid var(--border);
-    }
-
-    .timeline-role {
-      font-weight: 600;
-      font-size: 0.98rem;
-      color: var(--text);
-    }
-
-    .timeline-org {
+    .entry-period {
+      font-size: 0.84rem;
       color: var(--accent);
-      font-size: 0.85rem;
       font-weight: 500;
-      margin: 0.15rem 0 0.35rem;
+      white-space: nowrap;
     }
 
-    .timeline-desc {
+    .entry-org {
       color: var(--muted);
-      font-size: 0.85rem;
+      font-size: 0.9rem;
+      margin: 0.15rem 0 0.65rem;
     }
 
-    /* Projects Grid */
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 1.5rem;
-    }
-
-    .project-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.75rem;
+    .entry-bullets {
+      list-style: none;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+      gap: 0.35rem;
     }
 
-    .project-card:hover {
-      transform: translateY(-4px);
-      border-color: rgba(56, 189, 248, 0.45);
-      background: var(--surface-hover);
-    }
-
-    .project-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 0.6rem;
-    }
-
-    .project-eyebrow {
-      font-size: 0.75rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--accent);
-    }
-
-    .status-pill {
-      font-size: 0.7rem;
-      font-weight: 600;
-      color: #fde047;
-      background: rgba(253, 224, 71, 0.1);
-      border: 1px solid rgba(253, 224, 71, 0.25);
-      padding: 0.15rem 0.55rem;
-      border-radius: 999px;
-    }
-
-    .project-card h3 {
-      font-size: 1.2rem;
-      margin-bottom: 0.65rem;
-      line-height: 1.3;
-    }
-
-    .project-card p {
-      color: var(--muted);
-      font-size: 0.92rem;
-      margin-bottom: 1rem;
-    }
-
-    .project-highlights {
-      list-style: none;
-      margin-bottom: 1.5rem;
-    }
-
-    .project-highlights li {
+    .entry-bullets li {
       position: relative;
-      padding-left: 1.1rem;
-      font-size: 0.86rem;
+      padding-left: 1.15rem;
+      font-size: 0.92rem;
       color: #cbd5e1;
-      margin-bottom: 0.4rem;
     }
 
-    .project-highlights li::before {
+    .entry-bullets li::before {
       content: "▸";
       position: absolute;
       left: 0;
       color: var(--accent);
     }
 
-    .project-footer {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 0.75rem;
-      margin-top: auto;
-      padding-top: 1.1rem;
-      border-top: 1px solid var(--border);
-    }
-
-    .project-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.4rem;
-    }
-
-    .project-links a {
-      font-size: 0.83rem;
-      color: var(--accent);
-      font-weight: 500;
-    }
-
-    .project-links a:hover {
-      text-decoration: underline;
-    }
-
-    /* Skills */
-    .skills-grid {
+    /* Projects */
+    .projects-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 1.25rem;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1rem;
     }
 
-    .skills-card {
+    .project-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 1.5rem;
+      padding: 1.4rem 1.6rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.2s ease, background 0.2s ease;
     }
 
-    .skills-card h3 {
-      font-size: 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--accent);
-      margin-bottom: 1rem;
+    .project-card:hover {
+      border-color: rgba(56, 189, 248, 0.45);
+      background: var(--surface-hover);
+    }
+
+    .project-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.5rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .project-card h3 {
+      font-size: 1.05rem;
+      line-height: 1.3;
+    }
+
+    .status-pill {
+      font-size: 0.68rem;
+      font-weight: 600;
+      color: #fde047;
+      background: rgba(253, 224, 71, 0.1);
+      border: 1px solid rgba(253, 224, 71, 0.25);
+      padding: 0.14rem 0.5rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .project-card p {
+      font-size: 0.89rem;
+      color: var(--muted);
+      margin-bottom: 0.9rem;
     }
 
     .tags {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.5rem;
+      gap: 0.4rem;
     }
 
     .tag {
       background: rgba(15, 23, 42, 0.65);
       border: 1px solid var(--border);
       color: var(--text);
-      font-size: 0.78rem;
-      padding: 0.28rem 0.65rem;
+      font-size: 0.76rem;
+      padding: 0.25rem 0.6rem;
       border-radius: 6px;
     }
 
-    /* Contact */
-    .contact-card {
+    /* Skills Matrix */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+
+    .skill-group {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 2.5rem;
-      text-align: center;
+      padding: 1.2rem 1.4rem;
     }
 
-    .contact-card p {
+    .skill-group h3 {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+
+    /* Hobbies & Interests */
+    .hobbies-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+    }
+
+    .hobby-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.35rem;
+    }
+
+    .hobby-item strong {
+      display: block;
+      font-size: 0.94rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .hobby-item span {
+      font-size: 0.85rem;
       color: var(--muted);
-      max-width: 500px;
-      margin: 0.5rem auto 1.5rem;
+    }
+
+    /* Contact Strip */
+    .contact-bar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem 1.75rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .contact-bar p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .actions {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.6rem 1.15rem;
+      border-radius: 9px;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #0f172a;
+    }
+
+    .btn-secondary {
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid var(--border);
+      color: var(--text);
     }
 
     footer {
       text-align: center;
-      padding: 2rem 1.5rem 3rem;
       color: var(--muted);
-      font-size: 0.85rem;
-      border-top: 1px solid var(--border);
-      margin-top: 2rem;
+      font-size: 0.82rem;
+      padding-bottom: 2.5rem;
     }
 
-    @media (max-width: 720px) {
-      .about-grid {
-        grid-template-columns: 1fr;
+    @media (max-width: 640px) {
+      .cv-meta {
+        text-align: left;
       }
-      .nav-links {
-        gap: 1rem;
+      .cv-header, .entry, .card, .contact-bar {
+        padding: 1.25rem;
+      }
+    }
+
+    @media print {
+      header, .print-btn, .actions {
+        display: none;
+      }
+      body {
+        background: #fff;
+        color: #0f172a;
+      }
+      .cv-header, .entry, .card, .project-card, .skill-group, .hobby-item, .contact-bar {
+        background: #fff;
+        border: 1px solid #cbd5e1;
+      }
+      .entry-bullets li, .profile-text {
+        color: #1e293b;
+      }
+      .tag {
+        background: #f1f5f9;
+        color: #0f172a;
+        border-color: #cbd5e1;
       }
     }
   </style>
@@ -405,194 +446,148 @@
 <body>
 
   <header>
-    <nav>
-      <a href="#" class="logo">Sanele<span>.</span></a>
+    <nav aria-label="CV Sections">
       <div class="nav-links">
-        <a href="#about">About</a>
+        <a href="#profile">Profile</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
+        <a href="#hobbies">Hobbies</a>
         <a href="#contact">Contact</a>
       </div>
+      <button type="button" class="print-btn" onclick="window.print()">Save as PDF</button>
     </nav>
   </header>
 
   <main>
-    <!-- Hero -->
-    <section class="hero">
-      <span class="badge">ManEx Intern · Unilever Maydon Wharf</span>
-      <h1>Hi, I'm Sanele Mathonsi.</h1>
-      <p>
-        Computer Science graduate (UKZN) with 1 year of hands-on experience in data analytics, Power Platform, databases, and software development—building practical tools that turn raw data into clear decisions.
-      </p>
-      <div class="cta-group">
-        <a href="#projects" class="btn btn-primary">Explore Projects</a>
-        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+    <section class="cv-header">
+      <div>
+        <h1>Sanele Mathonsi</h1>
+        <div class="cv-role">Computer Science Graduate · Data Analytics &amp; Software Engineering</div>
+      </div>
+      <div class="cv-meta">
+        <span>Durban / KwaZulu-Natal, South Africa</span>
+        <!-- Replace with your real email before publishing -->
+        <a href="mailto:your.email@example.com">your.email@example.com</a>
+        <a href="https://github.com/sanelemathonsi123-msg" target="_blank" rel="noopener noreferrer">github.com/sanelemathonsi123-msg</a>
       </div>
     </section>
 
-    <!-- About & Experience -->
-    <section id="about">
-      <h2 class="section-title">About Me</h2>
-      <p class="section-subtitle">Combining Computer Science fundamentals with real-world industry experience.</p>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>
-            Over the past year in Manufacturing Excellence (ManEx) at Unilever Maydon Wharf, I have focused on end-to-end data work: extracting, transforming, validating, and visualizing operational data to help teams and leadership make faster, fact-based decisions.
-          </p>
-          <p>
-            With a Computer Science degree from the University of KwaZulu-Natal (UKZN), I bring a strong foundation in programming, relational databases, computer networks, and AI—alongside hands-on experience across the Microsoft Power Platform.
-          </p>
-        </div>
-
-        <div class="timeline-card">
-          <div class="timeline-item">
-            <div class="timeline-role">Manufacturing Excellence (ManEx) Intern</div>
-            <div class="timeline-org">Unilever · Maydon Wharf · 1 Year</div>
-            <div class="timeline-desc">Data transformation, validation, KPI visualization, and operational reporting across factory processes.</div>
-          </div>
-          <div class="timeline-item">
-            <div class="timeline-role">BSc Computer Science</div>
-            <div class="timeline-org">University of KwaZulu-Natal (UKZN)</div>
-            <div class="timeline-desc">Programming, data structures, databases, computer networks, and artificial intelligence.</div>
-          </div>
-        </div>
+    <section id="profile" class="cv-section">
+      <h2 class="section-heading">Profile</h2>
+      <div class="card">
+        <p class="profile-text">
+          BSc Computer Science graduate (UKZN) with 1 year of hands-on Manufacturing Excellence (ManEx) internship experience at Unilever Maydon Wharf. Experienced in extracting, transforming, validating, and visualizing operational KPIs using SQL, Python, and the Microsoft Power Platform, with growing full-stack, data engineering, and machine learning projects.
+        </p>
       </div>
     </section>
 
-    <!-- Projects (CS Grad Roadmap) -->
-    <section id="projects">
-      <h2 class="section-title">Featured Projects</h2>
-      <p class="section-subtitle">Core Computer Science, Data Engineering, and Full-Stack builds currently in progress.</p>
+    <section id="education" class="cv-section">
+      <h2 class="section-heading">Education</h2>
+      <div class="entry-list">
+        <article class="entry">
+          <div class="entry-top">
+            <h3 class="entry-title">BSc in Computer Science</h3>
+            <span class="entry-period">UKZN</span>
+          </div>
+          <div class="entry-org">University of KwaZulu-Natal</div>
+          <ul class="entry-bullets">
+            <li>Core coursework in programming, data structures &amp; algorithms, relational databases, computer networks, and artificial intelligence.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="cv-section">
+      <h2 class="section-heading">Work Experience</h2>
+      <div class="entry-list">
+        <article class="entry">
+          <div class="entry-top">
+            <h3 class="entry-title">Manufacturing Excellence (ManEx) Intern</h3>
+            <span class="entry-period">1 Year</span>
+          </div>
+          <div class="entry-org">Unilever · Maydon Wharf</div>
+          <ul class="entry-bullets">
+            <li>Transformed, cleaned, and validated factory datasets to support KPI tracking and operational reviews.</li>
+            <li>Built reporting and workflow solutions across Microsoft Power Platform and spreadsheet/database pipelines.</li>
+            <li>Collaborated with production and engineering stakeholders to turn raw metrics into clear action items.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="cv-section">
+      <h2 class="section-heading">Projects</h2>
       <div class="projects-grid">
-
-        <!-- Project 1 -->
         <article class="project-card">
           <div>
-            <div class="project-header">
-              <span class="project-eyebrow">Full-Stack · REST API</span>
+            <div class="project-top">
+              <h3>Task &amp; Inventory Management System</h3>
               <span class="status-pill">In Progress</span>
             </div>
-            <h3>Task &amp; Inventory Management System</h3>
-            <p>
-              A full-stack CRUD web application with user authentication, role-based access, and a normalized relational database backend.
-            </p>
-            <ul class="project-highlights">
-              <li>RESTful API handling validation, filtering, and database queries.</li>
-              <li>Responsive dashboard UI to create, update, and track items in real time.</li>
-              <li>Clean SQL schema design with proper indexing and foreign keys.</li>
-            </ul>
+            <p>Full-stack CRUD web app with authentication, role-based access, REST API, and normalized SQL schema.</p>
           </div>
-          <div class="project-footer">
-            <div class="project-tags">
-              <span class="tag">Python</span>
-              <span class="tag">SQL</span>
-              <span class="tag">JavaScript</span>
-              <span class="tag">REST API</span>
-            </div>
-            <div class="project-links">
-              <a href="#">Repo Soon →</a>
-            </div>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">SQL</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">REST API</span>
           </div>
         </article>
 
-        <!-- Project 2 -->
         <article class="project-card">
           <div>
-            <div class="project-header">
-              <span class="project-eyebrow">Data Engineering · ETL</span>
+            <div class="project-top">
+              <h3>Automated ETL Pipeline &amp; KPI Dashboard</h3>
               <span class="status-pill">In Progress</span>
             </div>
-            <h3>Automated ETL Pipeline &amp; KPI Dashboard</h3>
-            <p>
-              An end-to-end data pipeline that ingests raw CSV/API data, cleans and validates anomalies, loads it into a SQL warehouse, and visualizes trends.
-            </p>
-            <ul class="project-highlights">
-              <li>Automated Python scripts for schema validation and missing-value handling.</li>
-              <li>Star-schema data model optimized for fast analytical querying.</li>
-              <li>Interactive Power BI dashboard with dynamic date filtering and drill-downs.</li>
-            </ul>
+            <p>Ingests CSV/API data, runs schema and anomaly checks, loads a star schema, and feeds Power BI visuals.</p>
           </div>
-          <div class="project-footer">
-            <div class="project-tags">
-              <span class="tag">Python</span>
-              <span class="tag">SQL</span>
-              <span class="tag">Power BI</span>
-              <span class="tag">ETL</span>
-            </div>
-            <div class="project-links">
-              <a href="#">Repo Soon →</a>
-            </div>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Power BI</span>
+            <span class="tag">ETL</span>
           </div>
         </article>
 
-        <!-- Project 3 -->
         <article class="project-card">
           <div>
-            <div class="project-header">
-              <span class="project-eyebrow">AI / Machine Learning</span>
+            <div class="project-top">
+              <h3>Predictive Classification Web App</h3>
               <span class="status-pill">In Progress</span>
             </div>
-            <h3>Predictive Classification Web App</h3>
-            <p>
-              A machine learning project that trains, evaluates, and deploys a classification model (e.g., churn, fraud, or defect prediction) behind a simple web interface.
-            </p>
-            <ul class="project-highlights">
-              <li>Feature engineering, cross-validation, and model comparison (Logistic Regression, Random Forest).</li>
-              <li>Evaluated using precision, recall, F1-score, and confusion matrices.</li>
-              <li>Interactive UI allowing users to input values and receive instant predictions.</li>
-            </ul>
+            <p>Trains and compares classification models with cross-validation and serves predictions in a simple UI.</p>
           </div>
-          <div class="project-footer">
-            <div class="project-tags">
-              <span class="tag">Python</span>
-              <span class="tag">Scikit-Learn</span>
-              <span class="tag">Pandas</span>
-              <span class="tag">AI / ML</span>
-            </div>
-            <div class="project-links">
-              <a href="#">Repo Soon →</a>
-            </div>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Scikit-Learn</span>
+            <span class="tag">Pandas</span>
           </div>
         </article>
 
-        <!-- Project 4 -->
         <article class="project-card">
           <div>
-            <div class="project-header">
-              <span class="project-eyebrow">Algorithms · Visualization</span>
+            <div class="project-top">
+              <h3>Sorting &amp; Pathfinding Visualizer</h3>
               <span class="status-pill">In Progress</span>
             </div>
-            <h3>Sorting &amp; Pathfinding Visualizer</h3>
-            <p>
-              An interactive browser-based tool that animates classic Computer Science algorithms step-by-step to demonstrate time and space complexity.
-            </p>
-            <ul class="project-highlights">
-              <li>Visualizes Merge Sort, Quick Sort, BFS, DFS, and Dijkstra’s algorithm.</li>
-              <li>Controls for array size, grid obstacles, and execution speed.</li>
-              <li>Built purely with vanilla HTML, CSS, and JavaScript—no heavy frameworks.</li>
-            </ul>
+            <p>Interactive browser visualizer for Merge/Quick Sort, BFS, DFS, and Dijkstra with speed and grid controls.</p>
           </div>
-          <div class="project-footer">
-            <div class="project-tags">
-              <span class="tag">JavaScript</span>
-              <span class="tag">HTML / CSS</span>
-              <span class="tag">Algorithms</span>
-            </div>
-            <div class="project-links">
-              <a href="#">Demo Soon →</a>
-            </div>
+          <div class="tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">HTML / CSS</span>
+            <span class="tag">Algorithms</span>
           </div>
         </article>
-
       </div>
     </section>
 
-    <!-- Skills -->
-    <section id="skills">
-      <h2 class="section-title">Skills &amp; Technologies</h2>
-      <p class="section-subtitle">Tools across Power Platform, software development, and core Computer Science.</p>
+    <section id="skills" class="cv-section">
+      <h2 class="section-heading">Skills</h2>
       <div class="skills-grid">
-        <div class="skills-card">
+        <div class="skill-group">
           <h3>Power Platform &amp; BI</h3>
           <div class="tags">
             <span class="tag">Power BI</span>
@@ -600,11 +595,10 @@
             <span class="tag">Power Automate</span>
             <span class="tag">Power Query</span>
             <span class="tag">DAX</span>
-            <span class="tag">Semantic Models</span>
             <span class="tag">Azure Databricks</span>
           </div>
         </div>
-        <div class="skills-card">
+        <div class="skill-group">
           <h3>Languages &amp; Web</h3>
           <div class="tags">
             <span class="tag">Python</span>
@@ -615,45 +609,61 @@
             <span class="tag">CSS</span>
           </div>
         </div>
-        <div class="skills-card">
+        <div class="skill-group">
           <h3>CS &amp; Engineering</h3>
           <div class="tags">
-            <span class="tag">Data Structures &amp; Algorithms</span>
+            <span class="tag">Data Structures</span>
             <span class="tag">Database Design</span>
-            <span class="tag">Computer Networks</span>
-            <span class="tag">Artificial Intelligence</span>
+            <span class="tag">Networks</span>
+            <span class="tag">AI</span>
             <span class="tag">Git &amp; GitHub</span>
             <span class="tag">REST APIs</span>
           </div>
         </div>
-        <div class="skills-card">
+        <div class="skill-group">
           <h3>Data &amp; Soft Skills</h3>
           <div class="tags">
             <span class="tag">ETL &amp; Validation</span>
             <span class="tag">KPI Reporting</span>
             <span class="tag">Problem Solving</span>
-            <span class="tag">Collaboration</span>
             <span class="tag">Stakeholder Comm.</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact -->
-    <section id="contact">
-      <div class="contact-card">
-        <h2 class="section-title">Let's Connect</h2>
-        <p>Open to software development, data analytics, and BI opportunities. Reach out via email or connect on GitHub.</p>
-        <div class="cta-group" style="justify-content: center;">
-          <a href="mailto:your.email@example.com" class="btn btn-primary">Email Me</a>
-          <a href="https://github.com/sanelemathonsi123-msg" target="_blank" rel="noopener" class="btn btn-secondary">GitHub</a>
+    <section id="hobbies" class="cv-section">
+      <h2 class="section-heading">Hobbies &amp; Interests</h2>
+      <div class="hobbies-grid">
+        <div class="hobby-item">
+          <strong>Data Storytelling &amp; Dashboards</strong>
+          <span>Experimenting with clean layouts, executive summaries, and visual reporting.</span>
+        </div>
+        <div class="hobby-item">
+          <strong>Coding Challenges &amp; Systems</strong>
+          <span>Practicing algorithms, automation scripts, and side builds.</span>
+        </div>
+        <div class="hobby-item">
+          <strong>Continuous Learning</strong>
+          <span>Following cloud data tooling, AI workflows, and software architecture.</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="cv-section">
+      <h2 class="section-heading">Contact &amp; References</h2>
+      <div class="contact-bar">
+        <p>References available on request · Open to software, data analytics &amp; BI roles.</p>
+        <div class="actions">
+          <a href="mailto:your.email@example.com" class="btn btn-primary">Email</a>
+          <a href="https://github.com/sanelemathonsi123-msg" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
         </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <p>© 2026 Sanele Mathonsi · Built with HTML &amp; CSS</p>
+    <p>© 2026 Sanele Mathonsi</p>
   </footer>
 
 </body>
