@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sanele Mathonsi | Data Analytics & Manufacturing Excellence</title>
-  <meta name="description" content="Portfolio of Sanele Mathonsi — UKZN Computer Science graduate and ManEx Intern at Unilever Maydon Wharf specializing in Power BI, SQL, Azure Databricks, and operational analytics." />
+  <title>Sanele Mathonsi | Software & Data Portfolio</title>
+  <meta name="description" content="Portfolio of Sanele Mathonsi — UKZN Computer Science graduate specializing in data analytics, Power Platform, software engineering, and databases." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -247,24 +247,40 @@
       background: var(--surface-hover);
     }
 
+    .project-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.6rem;
+    }
+
     .project-eyebrow {
       font-size: 0.75rem;
       font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: var(--accent);
-      margin-bottom: 0.5rem;
+    }
+
+    .status-pill {
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: #fde047;
+      background: rgba(253, 224, 71, 0.1);
+      border: 1px solid rgba(253, 224, 71, 0.25);
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
     }
 
     .project-card h3 {
-      font-size: 1.25rem;
-      margin-bottom: 0.75rem;
+      font-size: 1.2rem;
+      margin-bottom: 0.65rem;
       line-height: 1.3;
     }
 
     .project-card p {
       color: var(--muted);
-      font-size: 0.93rem;
+      font-size: 0.92rem;
       margin-bottom: 1rem;
     }
 
@@ -276,9 +292,9 @@
     .project-highlights li {
       position: relative;
       padding-left: 1.1rem;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       color: #cbd5e1;
-      margin-bottom: 0.45rem;
+      margin-bottom: 0.4rem;
     }
 
     .project-highlights li::before {
@@ -291,16 +307,34 @@
     .project-footer {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.45rem;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
       margin-top: auto;
       padding-top: 1.1rem;
       border-top: 1px solid var(--border);
     }
 
+    .project-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .project-links a {
+      font-size: 0.83rem;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .project-links a:hover {
+      text-decoration: underline;
+    }
+
     /* Skills */
     .skills-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 1.25rem;
     }
 
@@ -329,8 +363,8 @@
       background: rgba(15, 23, 42, 0.65);
       border: 1px solid var(--border);
       color: var(--text);
-      font-size: 0.8rem;
-      padding: 0.3rem 0.7rem;
+      font-size: 0.78rem;
+      padding: 0.28rem 0.65rem;
       border-radius: 6px;
     }
 
@@ -388,10 +422,10 @@
       <span class="badge">ManEx Intern · Unilever Maydon Wharf</span>
       <h1>Hi, I'm Sanele Mathonsi.</h1>
       <p>
-        Computer Science graduate (UKZN) with 1 year of hands-on experience turning factory data into reliable dashboards, validated pipelines, and leadership-ready operational tools.
+        Computer Science graduate (UKZN) with 1 year of hands-on experience in data analytics, Power Platform, databases, and software development—building practical tools that turn raw data into clear decisions.
       </p>
       <div class="cta-group">
-        <a href="#projects" class="btn btn-primary">View Featured Projects</a>
+        <a href="#projects" class="btn btn-primary">Explore Projects</a>
         <a href="#contact" class="btn btn-secondary">Get in Touch</a>
       </div>
     </section>
@@ -399,16 +433,228 @@
     <!-- About & Experience -->
     <section id="about">
       <h2 class="section-title">About Me</h2>
-      <p class="section-subtitle">Bridging software fundamentals with real-world manufacturing analytics.</p>
+      <p class="section-subtitle">Combining Computer Science fundamentals with real-world industry experience.</p>
       <div class="about-grid">
         <div class="about-text">
           <p>
-            Over the past year in Manufacturing Excellence (ManEx) at Unilever Maydon Wharf, I have focused on end-to-end data work: extracting, transforming, validating, and visualizing production data so teams and leadership can make faster, fact-based decisions.
+            Over the past year in Manufacturing Excellence (ManEx) at Unilever Maydon Wharf, I have focused on end-to-end data work: extracting, transforming, validating, and visualizing operational data to help teams and leadership make faster, fact-based decisions.
           </p>
           <p>
-            With a Computer Science foundation from the University of KwaZulu-Natal (UKZN), I approach business reporting like an engineer—building scalable data models and practical applications that close visibility gaps on the factory floor.
+            With a Computer Science degree from the University of KwaZulu-Natal (UKZN), I bring a strong foundation in programming, relational databases, computer networks, and AI—alongside hands-on experience across the Microsoft Power Platform.
           </p>
         </div>
 
         <div class="timeline-card">
-          <div
+          <div class="timeline-item">
+            <div class="timeline-role">Manufacturing Excellence (ManEx) Intern</div>
+            <div class="timeline-org">Unilever · Maydon Wharf · 1 Year</div>
+            <div class="timeline-desc">Data transformation, validation, KPI visualization, and operational reporting across factory processes.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-role">BSc Computer Science</div>
+            <div class="timeline-org">University of KwaZulu-Natal (UKZN)</div>
+            <div class="timeline-desc">Programming, data structures, databases, computer networks, and artificial intelligence.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects (CS Grad Roadmap) -->
+    <section id="projects">
+      <h2 class="section-title">Featured Projects</h2>
+      <p class="section-subtitle">Core Computer Science, Data Engineering, and Full-Stack builds currently in progress.</p>
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="project-card">
+          <div>
+            <div class="project-header">
+              <span class="project-eyebrow">Full-Stack · REST API</span>
+              <span class="status-pill">In Progress</span>
+            </div>
+            <h3>Task &amp; Inventory Management System</h3>
+            <p>
+              A full-stack CRUD web application with user authentication, role-based access, and a normalized relational database backend.
+            </p>
+            <ul class="project-highlights">
+              <li>RESTful API handling validation, filtering, and database queries.</li>
+              <li>Responsive dashboard UI to create, update, and track items in real time.</li>
+              <li>Clean SQL schema design with proper indexing and foreign keys.</li>
+            </ul>
+          </div>
+          <div class="project-footer">
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">SQL</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">REST API</span>
+            </div>
+            <div class="project-links">
+              <a href="#">Repo Soon →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card">
+          <div>
+            <div class="project-header">
+              <span class="project-eyebrow">Data Engineering · ETL</span>
+              <span class="status-pill">In Progress</span>
+            </div>
+            <h3>Automated ETL Pipeline &amp; KPI Dashboard</h3>
+            <p>
+              An end-to-end data pipeline that ingests raw CSV/API data, cleans and validates anomalies, loads it into a SQL warehouse, and visualizes trends.
+            </p>
+            <ul class="project-highlights">
+              <li>Automated Python scripts for schema validation and missing-value handling.</li>
+              <li>Star-schema data model optimized for fast analytical querying.</li>
+              <li>Interactive Power BI dashboard with dynamic date filtering and drill-downs.</li>
+            </ul>
+          </div>
+          <div class="project-footer">
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">SQL</span>
+              <span class="tag">Power BI</span>
+              <span class="tag">ETL</span>
+            </div>
+            <div class="project-links">
+              <a href="#">Repo Soon →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card">
+          <div>
+            <div class="project-header">
+              <span class="project-eyebrow">AI / Machine Learning</span>
+              <span class="status-pill">In Progress</span>
+            </div>
+            <h3>Predictive Classification Web App</h3>
+            <p>
+              A machine learning project that trains, evaluates, and deploys a classification model (e.g., churn, fraud, or defect prediction) behind a simple web interface.
+            </p>
+            <ul class="project-highlights">
+              <li>Feature engineering, cross-validation, and model comparison (Logistic Regression, Random Forest).</li>
+              <li>Evaluated using precision, recall, F1-score, and confusion matrices.</li>
+              <li>Interactive UI allowing users to input values and receive instant predictions.</li>
+            </ul>
+          </div>
+          <div class="project-footer">
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Scikit-Learn</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">AI / ML</span>
+            </div>
+            <div class="project-links">
+              <a href="#">Repo Soon →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card">
+          <div>
+            <div class="project-header">
+              <span class="project-eyebrow">Algorithms · Visualization</span>
+              <span class="status-pill">In Progress</span>
+            </div>
+            <h3>Sorting &amp; Pathfinding Visualizer</h3>
+            <p>
+              An interactive browser-based tool that animates classic Computer Science algorithms step-by-step to demonstrate time and space complexity.
+            </p>
+            <ul class="project-highlights">
+              <li>Visualizes Merge Sort, Quick Sort, BFS, DFS, and Dijkstra’s algorithm.</li>
+              <li>Controls for array size, grid obstacles, and execution speed.</li>
+              <li>Built purely with vanilla HTML, CSS, and JavaScript—no heavy frameworks.</li>
+            </ul>
+          </div>
+          <div class="project-footer">
+            <div class="project-tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">HTML / CSS</span>
+              <span class="tag">Algorithms</span>
+            </div>
+            <div class="project-links">
+              <a href="#">Demo Soon →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <h2 class="section-title">Skills &amp; Technologies</h2>
+      <p class="section-subtitle">Tools across Power Platform, software development, and core Computer Science.</p>
+      <div class="skills-grid">
+        <div class="skills-card">
+          <h3>Power Platform &amp; BI</h3>
+          <div class="tags">
+            <span class="tag">Power BI</span>
+            <span class="tag">Power Apps</span>
+            <span class="tag">Power Automate</span>
+            <span class="tag">Power Query</span>
+            <span class="tag">DAX</span>
+            <span class="tag">Semantic Models</span>
+            <span class="tag">Azure Databricks</span>
+          </div>
+        </div>
+        <div class="skills-card">
+          <h3>Languages &amp; Web</h3>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Java</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+          </div>
+        </div>
+        <div class="skills-card">
+          <h3>CS &amp; Engineering</h3>
+          <div class="tags">
+            <span class="tag">Data Structures &amp; Algorithms</span>
+            <span class="tag">Database Design</span>
+            <span class="tag">Computer Networks</span>
+            <span class="tag">Artificial Intelligence</span>
+            <span class="tag">Git &amp; GitHub</span>
+            <span class="tag">REST APIs</span>
+          </div>
+        </div>
+        <div class="skills-card">
+          <h3>Data &amp; Soft Skills</h3>
+          <div class="tags">
+            <span class="tag">ETL &amp; Validation</span>
+            <span class="tag">KPI Reporting</span>
+            <span class="tag">Problem Solving</span>
+            <span class="tag">Collaboration</span>
+            <span class="tag">Stakeholder Comm.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="contact-card">
+        <h2 class="section-title">Let's Connect</h2>
+        <p>Open to software development, data analytics, and BI opportunities. Reach out via email or connect on GitHub.</p>
+        <div class="cta-group" style="justify-content: center;">
+          <a href="mailto:your.email@example.com" class="btn btn-primary">Email Me</a>
+          <a href="https://github.com/sanelemathonsi123-msg" target="_blank" rel="noopener" class="btn btn-secondary">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Sanele Mathonsi · Built with HTML &amp; CSS</p>
+  </footer>
+
+</body>
+</html>
